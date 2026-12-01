@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hibajone31@gmail.com"><img src="https://img.shields.io/badge/Email-0D0B1A?style=for-the-badge&logo=gmail&logoColor=C4B5FD&labelColor=7C3AED" /></a>
   <a href="https://www.linkedin.com/in/hiba-kljawe"><img src="https://img.shields.io/badge/LinkedIn-0D0B1A?style=for-the-badge&logo=linkedin&logoColor=C4B5FD&labelColor=0A66C2" /></a>
-  <a href="https://github.com/HiBA-Kl"><img src="https://komarev.com/ghpvc/?username=HiBA-Kl&label=Profile%20views&color=7C3AED&style=for-the-badge" /></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" />
