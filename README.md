@@ -29,7 +29,8 @@ const hiba = {
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="mailto:hibajone31@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hibajone31@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/hiba-kljawe-859383369"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/HiBA-Kl"><img src="https://img.shields.io/badge/GitHub-1E1B3A?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
@@ -38,21 +39,16 @@ const hiba = {
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,c,cpp,cs,mysql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py,java,c,cpp,cs,mysql,git,github&theme=dark" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,idea,godot,unity,discord&theme=dark" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/SQL-4C1D95?style=for-the-badge&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/Assembly-5B21B6?style=for-the-badge&logo=intel&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20Apps%20Script-6D28D9?style=for-the-badge&logo=google&logoColor=white" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=HiBA-Kl&hide_border=true&background=1E1B3A&ring=A78BFA&fire=F9A8D4&currStreakLabel=C4B5FD&sideLabels=E9D5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C4B5FD" />
+  <img src="https://img.shields.io/badge/TradingView-7C3AED?style=for-the-badge&logo=tradingview&logoColor=white" />
 </p>
 
 <p align="center">
