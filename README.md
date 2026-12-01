@@ -19,7 +19,7 @@ const hiba = {
   languages: ["Python", "Java", "C", "C++", "C#", "SQL", "Assembly","HTML", "Google Apps Script"],
   interests: ["AI", "Game Development", "Problem Solving"],
 
-  currentlyWorkingOn: ["LingoPlay-AI", "Team projects with Group 1"],
+  currentlyWorkingOn: ["LingoPlay-AI", "OBSCURA"],
   funFact: "I'm OK! 🙃 (says every programmer at 3 AM)"
 };
 ```
