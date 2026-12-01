@@ -70,12 +70,7 @@
 ## 📊 GitHub Pulse
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HiBA-Kl&show_icons=true&hide_border=true&bg_color=0D0B1A&title_color=C084FC&icon_color=F472B6&text_color=C4B5FD&ring_color=7C3AED&border_radius=16" height="170" />
-  <img src="https://streak-stats.demolab.com?user=HiBA-Kl&hide_border=true&background=0D0B1A&ring=7C3AED&fire=F472B6&currStreakNum=F5F3FF&sideNums=F5F3FF&currStreakLabel=C084FC&sideLabels=C4B5FD&dates=6B6394&border_radius=16" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HiBA-Kl&bg_color=0D0B1A&color=C4B5FD&line=7C3AED&point=F472B6&area=true&area_color=7C3AED&hide_border=true&radius=16" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=HiBA-Kl&hide_border=true&background=0D0B1A&ring=7C3AED&fire=F472B6&currStreakNum=F5F3FF&sideNums=F5F3FF&currStreakLabel=C084FC&sideLabels=C4B5FD&dates=6B6394&border_radius=16" width="60%" />
 </p>
 
 <p align="center">
