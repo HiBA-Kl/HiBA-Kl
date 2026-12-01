@@ -67,11 +67,7 @@
 
 <img src="assets/divider.svg" width="100%" />
 
-## 📊 GitHub Pulse
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=HiBA-Kl&hide_border=true&background=0D0B1A&ring=7C3AED&fire=F472B6&currStreakNum=F5F3FF&sideNums=F5F3FF&currStreakLabel=C084FC&sideLabels=C4B5FD&dates=6B6394&border_radius=16" width="60%" />
-</p>
+## 🐍 Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/HiBA-Kl/HiBA-Kl/output/snake-dark.svg" width="100%" alt="snake eating my contributions" />
