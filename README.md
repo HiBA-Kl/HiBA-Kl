@@ -6,17 +6,22 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=C4B5FD&center=true&vCenter=true&width=560&lines=Coding+with+coffee+%E2%98%95;Building+AI+%26+game+projects+%F0%9F%8E%AE;Turning+3+AM+bugs+into+features+%F0%9F%90%9B%E2%9C%A8;Always+learning+something+new+%F0%9F%92%9C" alt="typing" />
 </p>
 
-<p align="center">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hibajone31@gmail.com"><img src="https://img.shields.io/badge/Email-0D0B1A?style=for-the-badge&logo=gmail&logoColor=C4B5FD&labelColor=7C3AED" /></a>
-  <a href="https://www.linkedin.com/in/hiba-kljawe"><img src="https://img.shields.io/badge/LinkedIn-0D0B1A?style=for-the-badge&logo=linkedin&logoColor=C4B5FD&labelColor=0A66C2" /></a>
-</p>
-
 <img src="assets/divider.svg" width="100%" />
 
 ## 💜 About Me
 
 <p align="center">
   <img src="assets/about.svg" width="100%" alt="const hiba = { ... }" />
+</p>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hibajone31@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/hiba-kljawe"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" /></a>
+  <a href="https://github.com/HiBA-Kl"><img src="https://img.shields.io/badge/GitHub-1E1B3A?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" />
