@@ -52,16 +52,7 @@ const hiba = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=HiBA-Kl&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=1E1B3A&title_color=C4B5FD&icon_color=A78BFA&text_color=E9D5FF" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HiBA-Kl&layout=compact&theme=tokyonight&hide_border=true&bg_color=1E1B3A&title_color=C4B5FD&text_color=E9D5FF" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=HiBA-Kl&hide_border=true&background=1E1B3A&ring=A78BFA&fire=F9A8D4&currStreakLabel=C4B5FD&sideLabels=E9D5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C4B5FD" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HiBA-Kl&bg_color=1E1B3A&color=E9D5FF&line=A78BFA&point=F9A8D4&area=true&area_color=7C3AED&hide_border=true" />
 </p>
 
 <p align="center">
