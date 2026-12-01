@@ -12,7 +12,7 @@
 
 ```js
 const hiba = {
-  name: "Hiba",
+  name: "HiBA",
   role: "Software Engineering Student",
   college: "JCE – Azrieli College of Engineering, Jerusalem",
 
