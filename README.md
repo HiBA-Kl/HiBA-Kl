@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B3A,100:7C3AED&height=200&section=header&text=Hi%2C%20I'm%20Hiba%20%F0%9F%91%8B&fontSize=50&fontColor=F3E8FF&fontAlignY=38&desc=Software%20Engineering%20Student%20%40%20JCE&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B3A,100:7C3AED&height=200&section=header&text=Hi%2C%20I'm%20HiBA%20%F0%9F%91%8B&fontSize=50&fontColor=F3E8FF&fontAlignY=38&desc=Software%20Engineering%20Student%20%40%20JCE&descAlignY=58&descSize=18" width="100%" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ const hiba = {
   role: "Software Engineering Student",
   college: "JCE – Azrieli College of Engineering, Jerusalem",
 
-  languages: ["Python", "Java", "C", "C++", "C#", "SQL", "Assembly", "Google Apps Script"],
+  languages: ["Python", "Java", "C", "C++", "C#", "SQL", "Assembly","HTML", "Google Apps Script"],
   interests: ["AI", "Game Development", "Problem Solving"],
 
   currentlyWorkingOn: ["LingoPlay-AI", "Team projects with Group 1"],
