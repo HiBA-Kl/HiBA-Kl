@@ -71,6 +71,23 @@
 
 <img src="assets/divider.svg" width="100%" />
 
+## 🏆 Achievements
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%A6%88_Pull_Shark-7C3AED?style=for-the-badge" alt="Pull Shark" />
+  <img src="https://img.shields.io/badge/%F0%9F%A4%A0_Quickdraw-7C3AED?style=for-the-badge" alt="Quickdraw" />
+</p>
+
+### 🎯 Next Goals
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%91%A5_Pair_Extraordinaire-1E1B3A?style=for-the-badge" alt="Pair Extraordinaire" />
+  <img src="https://img.shields.io/badge/%E2%AD%90_Starstruck-1E1B3A?style=for-the-badge" alt="Starstruck" />
+  <img src="https://img.shields.io/badge/%F0%9F%8E%B2_YOLO-1E1B3A?style=for-the-badge" alt="YOLO" />
+</p>
+
+<img src="assets/divider.svg" width="100%" />
+
 ## 🐍 Contribution Snake
 
 <p align="center">
