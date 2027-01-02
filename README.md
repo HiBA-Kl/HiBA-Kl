@@ -78,5 +78,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:DB2777,100:0D0B1A&height=130&section=footer&text=Thanks%20for%20visiting%20%F0%9F%92%9C&fontSize=22&fontColor=F5F3FF&fontAlignY=72" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:DB2777,100:0D0B1A&height=130&section=footer&text=Thanks%20for%20visiting%20%F0%9F%92%9C&fontSize=22&fontColor=F5F3FF&fontAlignY=72" width="100%" alt="Thanks for visiting" />
 </p>
